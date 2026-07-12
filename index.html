@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinelog</title>
+    <link rel="icon" href="images/favicon.png">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="desktop-only">
+      <h1>Desktop Required</h1>
+      <p>This website is currently available only on desktop devices.</p>
+      <p>Please open it on a laptop or desktop computer.</p>
+    </div>
+
+    <nav>
+      <div class="nav-left-section">
+        <a href="index.html">
+          <img class="logo" src="images/cl-log.png">
+          <span class="logo-name">Cinelog</span>
+        </a>
+      </div>
+      <div class="nav-right-section">
+        <a class="home-link" href="index.html">
+          Home
+        </a>
+        <a href="watchlist.html">
+          Watchlist
+        </a>
+      </div>
+    </nav>
+
+    <div class="search-bar">
+      <div class="search-group">
+        <label>Search</label>
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" class="search-input">
+        <i class="fa-solid fa-xmark js-clear-search hidden"></i>
+      </div>
+
+      <div class="genre-group">
+        <label>Genre</label>
+        <select class="genre-select">
+          <option>Any</option>
+          <option>Action</option>
+          <option>Romance</option>
+          <option>Comedy</option>
+          <option>Drama</option>
+          <option>Horror</option>
+          <option>Sci-Fi</option>
+          <option>Animation</option>
+          <option>Thriller</option>
+        </select>
+        <i class="fa-solid fa-angle-down js-angle-down-genre"></i>
+        <i class="fa-solid fa-xmark js-clear-genre hidden"></i>
+      </div>      
+      
+      <div class="year-group">
+        <label>Year</label>
+        <select class="year-select">
+          <option>Any</option>
+        </select>
+        <i class="fa-solid fa-angle-down js-angle-down-year"></i>
+        <i class="fa-solid fa-xmark js-clear-year hidden"></i>
+      </div>
+
+      <div class="format-group">
+        <label>Format</label>
+        <select class="format-select">
+          <option>Any</option>
+          <option>Movie</option>
+          <option>Series</option>
+        </select>
+        <i class="fa-solid fa-angle-down js-angle-down-format"></i>
+        <i class="fa-solid fa-xmark js-clear-format hidden"></i>
+      </div>
+    </div>
+
+    <div id="search-results" class="results-grid hidden">
+      <h2>RESULTS</h2>
+      <div class="js-results-section results-section"></div>
+    </div>
+
+    <div class="movie-grid">
+      <div class="trending-section">
+        <h2>TRENDING NOW</h2>
+        <div class="scroll-container">
+          <button class="scroll-left">
+            <i class="fa-solid fa-angle-left"></i>
+          </button>
+          <div class="js-trending-cards-div trending-cards-div cards-div"></div>
+          <button class="scroll-right">
+            <i class="fa-solid fa-angle-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="popular-movies-section">
+        <h2>POPULAR MOVIES</h2>
+        <div class="scroll-container">
+          <button class="scroll-left">
+            <i class="fa-solid fa-angle-left"></i>
+          </button>
+          <div class="js-popular-movies-div popular-movies-div cards-div"></div>
+          <button class="scroll-right">
+            <i class="fa-solid fa-angle-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="popular-tv-shows-section">
+        <h2>POPULAR TV SHOWS</h2>
+        <div class="scroll-container">
+          <button class="scroll-left">
+            <i class="fa-solid fa-angle-left"></i>
+          </button>
+          <div class="js-popular-tv-shows-div popular-tv-shows-div cards-div"></div>
+          <button class="scroll-right">
+            <i class="fa-solid fa-angle-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="top-rated-movies-section">
+        <h2>TOP RATED MOVIES</h2>
+        <div class="scroll-container">
+          <button class="scroll-left">
+            <i class="fa-solid fa-angle-left"></i>
+          </button>
+          <div class="js-top-rated-movies-div top-rated-movies-div cards-div"></div>
+          <button class="scroll-right">
+            <i class="fa-solid fa-angle-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="top-rated-tv-shows-section">
+        <h2>TOP RATED TV SHOWS</h2>
+        <div class="scroll-container">
+          <button class="scroll-left">
+            <i class="fa-solid fa-angle-left"></i>
+          </button>
+          <div class="js-top-rated-tv-shows-div top-rated-tv-shows-div cards-div"></div>
+          <button class="scroll-right">
+            <i class="fa-solid fa-angle-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="upcoming-movies-section">
+        <h2>UPCOMING MOVIES</h2>
+        <div class="scroll-container">
+          <button class="scroll-left">
+            <i class="fa-solid fa-angle-left"></i>
+          </button>
+          <div class="js-upcoming-movies-div upcoming-movies-div cards-div"></div>
+          <button class="scroll-right">
+            <i class="fa-solid fa-angle-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="action-movies-section">
+        <h2>ACTION MOVIES</h2>
+        <div class="scroll-container">
+          <button class="scroll-left">
+            <i class="fa-solid fa-angle-left"></i>
+          </button>
+          <div class="js-action-movies-div action-movies-div cards-div"></div>
+          <button class="scroll-right">
+            <i class="fa-solid fa-angle-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="animation-section">
+        <h2>ANIMATION</h2>
+        <div class="scroll-container">
+          <button class="scroll-left">
+            <i class="fa-solid fa-angle-left"></i>
+          </button>
+          <div class="js-animation-div animation-div cards-div"></div>
+          <button class="scroll-right">
+            <i class="fa-solid fa-angle-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="scripts/search.js"></script>
+  </body>
+</html>

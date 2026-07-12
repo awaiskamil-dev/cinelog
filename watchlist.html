@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Watchlist - Cinelog</title>
+    <link rel="icon" href="images/favicon.png">
+  </head>
+  <body>
+    <nav>
+      <div class="nav-left-section">
+        <a href="index.html">
+          <img class="logo" src="images/cl-log.png">
+          <span class="logo-name">Cinelog</span>
+        </a>
+      </div>
+      <div class="nav-right-section">
+        <a class="home-link" href="index.html">
+          Home
+        </a>
+        <a href="watchlist.html">
+          Watchlist
+        </a>
+      </div>
+    </nav>
+
+    <div class="completed-section">
+      <h2 class="watchlist-heading">Completed</h2>
+      <table>
+        <thead>
+          <tr class="heading-row">
+            <th class="title-heading">Title</th>
+            <th class="col-stats">Rating</th>
+            <th class="col-stats">Year</th>
+            <th class="col-stats">Type</th>
+          </tr>
+        </thead>
+        <tbody class="js-completed-tbody"></tbody>
+      </table>
+    </div>
+
+    <div class="planning-section">
+      <h2 class="watchlist-heading">Planning</h2>
+      <table>
+        <thead>
+          <tr class="heading-row">
+            <th class="title-heading">Title</th>
+            <th class="col-stats">Rating</th>
+            <th class="col-stats">Year</th>
+            <th class="col-stats">Type</th>
+          </tr>
+        </thead>
+        <tbody class="js-planning-tbody"></tbody>
+      </table>
+    </div>
+    
+    <script src="config.js"></script>
+    <script src="scripts/watchlist.js"></script>
+  </body>
+</html>
